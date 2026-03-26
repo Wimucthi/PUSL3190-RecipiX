@@ -1,0 +1,38 @@
+{
+  "name": "Umami Vegetable Fried Rice",
+  "cuisine": "Asian",
+  "ingredients": [
+    {
+      "item": "Uncooked Jasmine Rice",
+      "amount": "2 cups"
+    },
+    {
+      "item": "Water",
+      "amount": "3 cups"
+    },
+    {
+      "item": "Carrots",
+      "amount": "2 medium, finely diced"
+    },
+    {
+      "item": "Fresh Green Beans",
+      "amount": "1 cup, trimmed and cut into 1/2-inch pieces"
+    },
+    {
+      "item": "Garlic",
+      "amount": "3 cloves, minced"
+    },
+    {
+      "item": "Fresh Ginger",
+      "amount": "1 inch piece, grated"
+    },
+    {
+      "item": "Neutral Cooking Oil",
+      "amount": "2 tablespoons (e.g., canola, grapeseed)"
+    },
+    {
+      "item": "Light Soy Sauce",
+      "amount": "3 tablespoons"
+    },
+    {
+      "
