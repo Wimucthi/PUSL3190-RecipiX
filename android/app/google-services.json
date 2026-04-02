@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "489510611333",
+    "project_id": "recipix-8cc26",
+    "storage_bucket": "recipix-8cc26.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:489510611333:android:ab729fb733d4d11f627cec",
+        "android_client_info": {
+          "package_name": "com.smartrecipeai.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApEY9zgJWX9TvWjt9a-07W2zLKmePlAp4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
