@@ -1,0 +1,16 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 20010904//EN"
+ "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg version="1.0" xmlns="http://www.w3.org/2000/svg"
+ width="24.000000pt" height="24.000000pt" viewBox="0 0 24.000000 24.000000"
+ preserveAspectRatio="xMidYMid meet">
+
+<g transform="translate(0.000000,24.000000) scale(0.100000,-0.100000)"
+fill="#000000" stroke="none">
+<path d="M12 228 c-16 -16 -16 -200 0 -216 14 -14 118 -16 118 -2 0 6 -25 10
+-55 10 l-55 0 0 100 0 100 55 0 c30 0 55 5 55 10 0 14 -104 12 -118 -2z"/>
+<path d="M160 183 c0 -4 10 -17 22 -30 l21 -23 -61 0 c-35 0 -62 -4 -62 -10 0
+-6 27 -10 62 -10 l61 0 -23 -25 c-38 -40 -13 -42 27 -2 l37 37 -34 35 c-32 33
+-50 43 -50 28z"/>
+</g>
+</svg>
